@@ -10,7 +10,7 @@ async function gerarCodigo() {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": "Bearer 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"
+            "Authorization": "Bearer <key aqui>"
         },
         body: JSON.stringify({
             model: "llama-3.3-70b-versatile",
@@ -33,5 +33,6 @@ async function gerarCodigo() {
     blocoCodigo.textContent = resultado
     resultadoCodigo.srcdoc = resultado
 }
+
 
 botao.addEventListener("click", gerarCodigo)
